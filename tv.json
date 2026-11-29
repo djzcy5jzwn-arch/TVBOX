@@ -1,0 +1,16 @@
+{
+  "spider": "https://qist.wyfc.qzz.io/jar/fan.txt;md5;fa149671d3bfb3a718b98c77f47cef45",
+  "wallpaper": "https://www.loliapi.com/acg/",
+  "sites": [
+    {"key": "bdzy", "name": "☁️百度资源", "type": 1, "api": "https://api.apibdzy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "changeable": 1},
+    {"key": "jyzy", "name": "🦅金鹰资源", "type": 1, "api": "https://jyzyapi.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "changeable": 1},
+    {"key": "玩偶", "name": "👽玩偶哥哥┃4K弹幕", "type": 3, "api": "csp_WoGGGuard", "timeout": 30, "searchable": 1, "quickSearch": 1, "changeable": 1, "ext": {"Cloud-drive": "https://qist.wyfc.qzz.io/tvfan/Cloud-drive.txt"}},
+    {"key": "YGP", "name": "🚀荐影┃预告片", "type": 3, "api": "csp_YGPGuard", "searchable": 1},
+    {"key": "厂长", "name": "📔厂长┃不卡", "type": 3, "api": "csp_NewCzGuard", "searchable": 1, "quickSearch": 1}
+  ],
+  "lives": [
+    {"name": "直播", "type": 0, "url": "https://xykt-fix.github.io/unf.m3u", "epg": "https://epg.pw/xmltv/epg_CN.xml"},
+    {"name": "中国台", "type": 0, "url": "https://iptv-org.github.io/iptv/countries/cn.m3u", "epg": "https://epg.pw/xmltv/epg_CN.xml"}
+  ],
+  "flags": ["youku", "qq", "iqiyi", "qiyi", "letv", "sohu", "mgtv", "bilibili", "wasu", "优酷", "芒果", "腾讯", "爱奇艺", "奇艺", "哔哩哔哩", "搜狐", "乐视", "优盘"]
+}
