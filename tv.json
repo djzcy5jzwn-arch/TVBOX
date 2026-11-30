@@ -616,8 +616,8 @@
     {
       "name": "直播",
       "type": 0,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/cicivi/jsyd-iptv/refs/heads/main/m3u/iptv.m3u8",
-      "epg": "https://epg.pw/xmltv/epg_CN.xml",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/djzcy5jzwn-arch/TVBOX/main/live.txt",
+      "epg": "https://epg.51zmt.top:8000/e.xml",
       "playerType": 2
     }
   ],
